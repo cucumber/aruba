@@ -41,7 +41,7 @@ jobs:
         # Cucumber 11 | Ruby 3.2
         # Cucumber 12 | Ruby 3.3
         #
-        ruby: ["3.3", "3.4", "jruby-10.0", "4.0"]
+        ruby: ["3.3", "3.4", "jruby-10.0", "4.0", "4.1"]
         appraisal: [cucumber_11, cucumber_12]
         include:
           - ruby: "3.2"
@@ -71,7 +71,7 @@ jobs:
       matrix:
         # This will automatically pick the latest supported version of Cucumber
         # for each Ruby version
-        ruby: ["3.2", "3.3", "3.4", "4.0"]
+        ruby: ["3.2", "3.3", "3.4", "4.0", "4.1"]
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -94,7 +94,7 @@ jobs:
       matrix:
         # This will automatically pick the latest supported version of Cucumber
         # for each Ruby version
-        ruby: ["3.2", "3.3", "3.4", "4.0"]
+        ruby: ["3.2", "3.3", "3.4", "4.0", "4.1"]
     runs-on: windows-latest
     steps:
       - name: git config autocrlf
