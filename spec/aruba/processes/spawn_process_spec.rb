@@ -95,6 +95,18 @@ RSpec.describe Aruba::Processes::SpawnProcess, type: :aruba do
     end
   end
 
+  describe '#stdin' do
+    let(:command_line) { "ruby -e 'puts gets'" }
+
+    it 'returns the stdin of the running process' do
+      process.start
+      process.stdin.puts 'hello'
+      process.stop
+
+      expect(process.stdout).to eq "hello\n"
+    end
+  end
+
   describe '#write' do
     let(:command_line) { "ruby -e 'puts gets'" }
 

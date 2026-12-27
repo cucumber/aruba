@@ -194,7 +194,7 @@ module Aruba
       def stdin
         return if @process.exited?
 
-        @process.io.stdin
+        @process.stdin
       end
 
       # Access to stdout of process
