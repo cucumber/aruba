@@ -13,7 +13,7 @@
 # The `-v $PWD:/aruba` will make the container pick up any changes to the
 # code, so you can edit and re-run the tests.
 
-FROM docker.io/ruby:4.0
+FROM docker.io/ruby:4.1
 
 RUN mkdir /aruba
 
